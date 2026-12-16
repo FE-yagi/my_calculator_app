@@ -126,7 +126,7 @@ class _AuthWrapperState extends State<AuthWrapper> {
               ),
               const SizedBox(height: 40),
               const Text(
-                'ver 2.3.13-pwaa',
+                'ver 2.3.13b-pwa',
                 style: TextStyle(fontSize: 12, color: Colors.grey),
               ),
             ],
@@ -218,7 +218,7 @@ class _DeliveryCalculatorScreenState extends State<DeliveryCalculatorScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('納期計算アプリ ver 2.3.13-pwaa'),
+        title: const Text('納期計算アプリ ver 2.3.13b-pwa'),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: _isLoading
@@ -255,7 +255,7 @@ class _DeliveryCalculatorScreenState extends State<DeliveryCalculatorScreen> {
                   ),
                   const SizedBox(height: 8),
 
-                  // 【Ver 2.3.13新機能】ADF / AVP 機種の場合にカタログ専用コントロールを表示
+                  // 【Ver 2.3.13b新機能】ADF / AVP 機種の場合にカタログ専用コントロールを表示
                   if (isAdcAvp) ...[
                     Card(
                       elevation: 2,

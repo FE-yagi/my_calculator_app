@@ -65,7 +65,7 @@ class _AuthWrapperState extends State<AuthWrapper> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('認証画面 ver 2.3.13-pwaa'),
+        title: const Text('認証画面 ver 2.3.13b-pwa'),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: Center(
